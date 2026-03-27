@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "msedge",
+            "request": "launch",
+            "name": "Open Venetian Quiz",
+            "url": "file:///C:/Users/Busra/dev/game-on/index.html",
+            "webRoot": "${workspaceFolder}/game-on"
+        },
+        {
+            "type": "msedge",
+            "request": "launch",
+            "name": "Open Venetian Quiz with Live Server",
+            "url": "http://127.0.0.1:5500/game-on/index.html",
+            "webRoot": "${workspaceFolder}/game-on"
+        }
+    ]
+}

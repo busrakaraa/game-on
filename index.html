@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#701717" />
+    <title>Venetian Word Quest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Manrope:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero-card">
+        <div class="hero-top">
+          <div>
+            <p class="eyebrow">Italian Quiz Game</p>
+            <h1>Venetian Word Quest</h1>
+            <p class="intro">
+              Test your Italian instincts by matching Venetian words to their meanings.
+              Build a streak, beat your best score, and learn a little Veneto along the way.
+            </p>
+          </div>
+          <aside class="mini-panel" aria-label="Game mode">
+            <span class="mini-label">Mode</span>
+            <strong>10 fast rounds</strong>
+            <span class="mini-copy">Made for laptop and iPhone play.</span>
+          </aside>
+        </div>
+
+        <div class="stats-row">
+          <article class="stat-card">
+            <span class="stat-label">Score</span>
+            <strong id="score">0</strong>
+          </article>
+          <article class="stat-card">
+            <span class="stat-label">Streak</span>
+            <strong id="streak">0</strong>
+          </article>
+          <article class="stat-card">
+            <span class="stat-label">Round</span>
+            <strong><span id="round">1</span>/<span id="total-rounds">10</span></strong>
+          </article>
+        </div>
+
+        <section class="quiz-card">
+          <div class="prompt-wrap">
+            <p class="prompt-label">What does this Venetian word mean?</p>
+            <h2 id="question-word">Loading...</h2>
+            <p id="fact" class="fact"></p>
+          </div>
+
+          <div id="choices" class="choices" aria-live="polite"></div>
+
+          <div class="feedback-row">
+            <p id="feedback" class="feedback">Choose the best answer to begin.</p>
+            <button id="next-button" class="next-button" disabled>Next</button>
+          </div>
+        </section>
+
+        <section class="footer-note">
+          <p id="best-score-text">Best score: 0/10</p>
+          <button id="restart-button" class="ghost-button">Restart game</button>
+        </section>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
